@@ -6,6 +6,9 @@ enableRobotsTXT = true
 timeZone = "Asia/Seoul"
 
 [params]
+  # 보류(dormant) 스위치 — true 동안: 전 페이지 <meta name="robots" content="noindex,follow">,
+  # sitemap.xml은 빈 urlset, robots.txt의 Sitemap 줄 생략. 매체 재개 시 이 한 줄을 false로 바꾼다.
+  dormant = true
   description = "English-language guides and data-driven stories on Korean local businesses, neighborhoods, and city life."
   # G-GTM: 실 컨테이너 ID 발급 전 placeholder — 빈 값이면 GTM 스니펫 미출력
   gtm_id = ""
